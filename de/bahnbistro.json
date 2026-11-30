@@ -1,0 +1,319 @@
+{
+  "id": "bahnbistro",
+  "title": "OEBB Bahnbistro",
+  "url": "https://bahnbistro.digiattack.net",
+  "type": "full",
+  "icon": "train",
+  "cuisine": [
+    "Kantine"
+  ],
+  "coordinates": {
+    "lat": 48.2215,
+    "lon": 16.3952
+  },
+  "fetchedAt": "2026-11-30T15:46:54.336Z",
+  "error": null,
+  "days": {
+    "2026-11-30": {
+      "categories": [
+        {
+          "name": "Vorspeise",
+          "items": [
+            {
+              "title": "Obst",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise",
+          "items": [
+            {
+              "title": "Ofen-Camembert",
+              "price": null,
+              "tags": [],
+              "allergens": "A,G",
+              "description": "Butterkartoffeln, Preiselbeeren"
+            },
+            {
+              "title": "Koriander-Chicken",
+              "price": null,
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,E,F,N,R",
+              "description": "Maisreis & Brokkoli, Gerösteter Sesam"
+            },
+            {
+              "title": "Pasta Tonno",
+              "price": null,
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,C,D,G",
+              "description": "Thunfischsugo & Oliven, Parmesan"
+            }
+          ]
+        },
+        {
+          "name": "Dessert",
+          "items": [
+            {
+              "title": "Dessert",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-11-30T15:46:53.378Z"
+    },
+    "2026-12-01": {
+      "categories": [
+        {
+          "name": "Vorspeise",
+          "items": [
+            {
+              "title": "Obst",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise",
+          "items": [
+            {
+              "title": "Brokkoli-Käselaibchen",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C,G,L,M",
+              "description": "Duftreis & Sauce Tartare, Bunte Kresse"
+            },
+            {
+              "title": "Krustenbraten",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C",
+              "description": "Apfel-Blaukraut & Saftl, Erdäpfelknödel"
+            },
+            {
+              "title": "Yellow Chicken-Curry",
+              "price": null,
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,C,D",
+              "description": "Erbsen & Kartoffeln, Eggnoodles"
+            }
+          ]
+        },
+        {
+          "name": "Dessert",
+          "items": [
+            {
+              "title": "Dessert",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-11-30T15:46:53.378Z"
+    },
+    "2026-12-02": {
+      "categories": [
+        {
+          "name": "Vorspeise",
+          "items": [
+            {
+              "title": "Obst",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise",
+          "items": [
+            {
+              "title": "Böhmische Krautpfanne",
+              "price": null,
+              "tags": [],
+              "allergens": "A,F,L",
+              "description": "Frisches Kraut & Plantcream, Semmelknödel"
+            },
+            {
+              "title": "Ausgelöstes Backhendl",
+              "price": null,
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,C,M",
+              "description": "Erdäpfel-Gurkensalat, Zitrone"
+            },
+            {
+              "title": "Jägerschnitzerl",
+              "price": null,
+              "tags": [
+                "Schweinefleisch"
+              ],
+              "allergens": "A",
+              "description": "Pilze, Speck & Röstwiebel, Kroketten"
+            }
+          ]
+        },
+        {
+          "name": "Dessert",
+          "items": [
+            {
+              "title": "Dessert",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-11-30T15:46:53.378Z"
+    },
+    "2026-12-03": {
+      "categories": [
+        {
+          "name": "Vorspeise",
+          "items": [
+            {
+              "title": "Obst",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise",
+          "items": [
+            {
+              "title": "Tortelloni Quinoa-Spinat",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,H",
+              "description": "Tomatenragout & Basilikum, Grana Vegano"
+            },
+            {
+              "title": "Hirschragout",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C,L,O",
+              "description": "Frische Knöpfle, Moosbeeren"
+            },
+            {
+              "title": "Putenwurstknödel",
+              "price": null,
+              "tags": [
+                "Pute"
+              ],
+              "allergens": "A,C",
+              "description": "Gabelkraut, Frischer Schnittlauch"
+            }
+          ]
+        },
+        {
+          "name": "Dessert",
+          "items": [
+            {
+              "title": "Zwetschkenkuchen",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-11-30T15:46:53.378Z"
+    },
+    "2026-12-04": {
+      "categories": [
+        {
+          "name": "Vorspeise",
+          "items": [
+            {
+              "title": "Obst",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise",
+          "items": [
+            {
+              "title": "Apfelstrudel",
+              "price": null,
+              "tags": [],
+              "allergens": "A,G",
+              "description": "Vanillesauce & Schlagobers, Zimt-Zucker"
+            },
+            {
+              "title": "Fish & Chips",
+              "price": null,
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,C,D,G,M",
+              "description": "Backfisch & Wedges, Mushy Peas & Sauce Remoulade"
+            },
+            {
+              "title": "Cremespinat",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C",
+              "description": "Rösterdäpfel & Spiegelei, Plantcream"
+            }
+          ]
+        },
+        {
+          "name": "Dessert",
+          "items": [
+            {
+              "title": "Dessert",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-11-30T15:46:53.378Z"
+    }
+  }
+}
