@@ -14,7 +14,7 @@
     "lat": 48.2223,
     "lon": 16.3944
   },
-  "fetchedAt": "2026-11-30T15:46:54.987Z",
+  "fetchedAt": "2026-12-01T22:51:44.676Z",
   "error": null,
   "days": {
     "2026-11-30": {
@@ -23,39 +23,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl with Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "with jasmine fragrant rice, fresh vegetables, grilled pumpkin, fresh coriander, seed mix, sesame, pumpkin spice and mango coconut sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Hot lemon turmeric",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Hot elderberry grape",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "A spicy chai base meets a homemade matcha base and is combined with steamed milk. The result is a balanced hot drink with a creamy texture that combines the bitter, aromatic note of matcha with the warming spice of pumpkin spice."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-01": {
       "categories": [
@@ -63,39 +47,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl with Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "with jasmine fragrant rice, fresh vegetables, grilled pumpkin, fresh coriander, seed mix, sesame, pumpkin spice and mango coconut sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Hot lemon turmeric",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Hot elderberry grape",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "A spicy chai base meets a homemade matcha base and is combined with steamed milk. The result is a balanced hot drink with a creamy texture that combines the bitter, aromatic note of matcha with the warming spice of pumpkin spice."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-02": {
       "categories": [
@@ -103,39 +71,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl with Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "with jasmine fragrant rice, fresh vegetables, grilled pumpkin, fresh coriander, seed mix, sesame, pumpkin spice and mango coconut sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Hot lemon turmeric",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Hot elderberry grape",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "A spicy chai base meets a homemade matcha base and is combined with steamed milk. The result is a balanced hot drink with a creamy texture that combines the bitter, aromatic note of matcha with the warming spice of pumpkin spice."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-03": {
       "categories": [
@@ -143,39 +95,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl with Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "with jasmine fragrant rice, fresh vegetables, grilled pumpkin, fresh coriander, seed mix, sesame, pumpkin spice and mango coconut sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Hot lemon turmeric",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Hot elderberry grape",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "A spicy chai base meets a homemade matcha base and is combined with steamed milk. The result is a balanced hot drink with a creamy texture that combines the bitter, aromatic note of matcha with the warming spice of pumpkin spice."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-04": {
       "categories": [
@@ -183,39 +119,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl with Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "with jasmine fragrant rice, fresh vegetables, grilled pumpkin, fresh coriander, seed mix, sesame, pumpkin spice and mango coconut sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Hot lemon turmeric",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Hot elderberry grape",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "A spicy chai base meets a homemade matcha base and is combined with steamed milk. The result is a balanced hot drink with a creamy texture that combines the bitter, aromatic note of matcha with the warming spice of pumpkin spice."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     }
   }
 }

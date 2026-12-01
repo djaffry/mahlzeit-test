@@ -14,7 +14,7 @@
     "lat": 48.2223,
     "lon": 16.3944
   },
-  "fetchedAt": "2026-11-30T15:46:54.987Z",
+  "fetchedAt": "2026-12-01T22:51:44.676Z",
   "error": null,
   "days": {
     "2026-11-30": {
@@ -23,39 +23,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl mit Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "mit Jasmin-Duftreis, frischem Gemüse, gegrilltem Kürbis, frischem Koriander, Kernmix, Sesam, Pumpkin Spice und Mango Kokos Sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Heiße Zitrone Kurkuma",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Heißer Holunder Traube",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "Eine würzige Chai-Basis trifft auf eine hausgemachte Matcha-Basis und wird mit aufgeschäumter Milch vereint. So entsteht ein ausgewogenes Heißgetränk mit cremiger Textur, das die herb-aromatische Note des Matchas mit der wärmenden Würze von Pumpkin Spice verbindet."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-01": {
       "categories": [
@@ -63,39 +47,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl mit Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "mit Jasmin-Duftreis, frischem Gemüse, gegrilltem Kürbis, frischem Koriander, Kernmix, Sesam, Pumpkin Spice und Mango Kokos Sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Heiße Zitrone Kurkuma",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Heißer Holunder Traube",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "Eine würzige Chai-Basis trifft auf eine hausgemachte Matcha-Basis und wird mit aufgeschäumter Milch vereint. So entsteht ein ausgewogenes Heißgetränk mit cremiger Textur, das die herb-aromatische Note des Matchas mit der wärmenden Würze von Pumpkin Spice verbindet."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-02": {
       "categories": [
@@ -103,39 +71,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl mit Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "mit Jasmin-Duftreis, frischem Gemüse, gegrilltem Kürbis, frischem Koriander, Kernmix, Sesam, Pumpkin Spice und Mango Kokos Sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Heiße Zitrone Kurkuma",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Heißer Holunder Traube",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "Eine würzige Chai-Basis trifft auf eine hausgemachte Matcha-Basis und wird mit aufgeschäumter Milch vereint. So entsteht ein ausgewogenes Heißgetränk mit cremiger Textur, das die herb-aromatische Note des Matchas mit der wärmenden Würze von Pumpkin Spice verbindet."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-03": {
       "categories": [
@@ -143,39 +95,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl mit Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "mit Jasmin-Duftreis, frischem Gemüse, gegrilltem Kürbis, frischem Koriander, Kernmix, Sesam, Pumpkin Spice und Mango Kokos Sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Heiße Zitrone Kurkuma",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Heißer Holunder Traube",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "Eine würzige Chai-Basis trifft auf eine hausgemachte Matcha-Basis und wird mit aufgeschäumter Milch vereint. So entsteht ein ausgewogenes Heißgetränk mit cremiger Textur, das die herb-aromatische Note des Matchas mit der wärmenden Würze von Pumpkin Spice verbindet."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     },
     "2026-12-04": {
       "categories": [
@@ -183,39 +119,23 @@
           "name": "Seasonals",
           "items": [
             {
-              "title": "Pumpkin Spice Bowl mit Chicken",
-              "price": null,
-              "tags": [
-                "Huhn"
-              ],
-              "allergens": null,
-              "description": null
-            },
-            {
-              "title": "Pumpkin Spice Curry",
-              "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": "mit Jasmin-Duftreis, frischem Gemüse, gegrilltem Kürbis, frischem Koriander, Kernmix, Sesam, Pumpkin Spice und Mango Kokos Sauce."
-            },
-            {
-              "title": "Pumpkin Spice Chai Latte",
+              "title": "Heiße Zitrone Kurkuma",
               "price": null,
               "tags": [],
               "allergens": null,
               "description": null
             },
             {
-              "title": "Pumpkin Chai Matcha Latte",
+              "title": "Heißer Holunder Traube",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": "Eine würzige Chai-Basis trifft auf eine hausgemachte Matcha-Basis und wird mit aufgeschäumter Milch vereint. So entsteht ein ausgewogenes Heißgetränk mit cremiger Textur, das die herb-aromatische Note des Matchas mit der wärmenden Würze von Pumpkin Spice verbindet."
+              "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-11-30T15:46:53.378Z"
+      "fetchedAt": "2026-12-01T22:51:43.424Z"
     }
   }
 }
