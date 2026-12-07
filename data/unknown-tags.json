@@ -6,7 +6,7 @@
     },
     "Kalbfleisch": {
       "adapter": "quartiersechs",
-      "example": "Wiener Schnitzel vom Kalb, Erdäpfel - Vogerlsalat, Preiselbeeren, Zitrone"
+      "example": "Kalbsbutterschnitzel, Naturjus, Erdäpfelpüree, Broccoliröschen"
     },
     "Alkoholfrei": {
       "adapter": "quartiersechs",
