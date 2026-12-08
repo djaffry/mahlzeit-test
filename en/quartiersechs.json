@@ -12,7 +12,7 @@
     "lat": 48.2218,
     "lon": 16.3935
   },
-  "fetchedAt": "2026-12-07T15:45:47.942Z",
+  "fetchedAt": "2026-12-08T15:41:46.567Z",
   "error": null,
   "days": {
     "2026-12-07": {
@@ -442,10 +442,10 @@
           "name": "Cream or mousse",
           "items": [
             {
-              "title": "Lemon Creme Brulee",
+              "title": "Lemon Creme Brulee Filled Profiteroles, Orange and Gingerbread",
               "price": null,
               "tags": [],
-              "allergens": "C,G",
+              "allergens": "A,C,F,G,H",
               "description": null
             }
           ]
@@ -454,7 +454,7 @@
           "name": "Cakes and tarts",
           "items": [
             {
-              "title": "Vegan banana cake, nut granola",
+              "title": "Vegan banana cake, nut granola, vegan cherry crumble cake",
               "price": null,
               "tags": [
                 "Vegan"
@@ -479,7 +479,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-08T15:41:44.351Z"
     },
     "2026-12-10": {
       "categories": [
