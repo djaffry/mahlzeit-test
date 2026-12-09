@@ -11,7 +11,7 @@
     "lat": 48.2215,
     "lon": 16.3952
   },
-  "fetchedAt": "2026-12-07T15:45:47.246Z",
+  "fetchedAt": "2026-12-09T18:03:25.406Z",
   "error": null,
   "days": {
     "2026-12-07": {
@@ -32,7 +32,7 @@
           "name": "Main course",
           "items": [
             {
-              "title": "Main1",
+              "title": "Window day - closed",
               "price": null,
               "tags": [],
               "allergens": null,
@@ -67,7 +67,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-08": {
       "categories": [
@@ -87,14 +87,14 @@
           "name": "Main course",
           "items": [
             {
-              "title": "Main1",
+              "title": "Have a nice holiday",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": null
+              "description": "wishes you your BahnBistro team Lassallestrasse"
             },
             {
-              "title": "Main2",
+              "title": "Mary Conception",
               "price": null,
               "tags": [],
               "allergens": null,
@@ -122,7 +122,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-09": {
       "categories": [
@@ -130,9 +130,11 @@
           "name": "Appetizer",
           "items": [
             {
-              "title": "Entrance",
+              "title": "fruit",
               "price": null,
-              "tags": [],
+              "tags": [
+                "Vegan"
+              ],
               "allergens": null,
               "description": null
             }
@@ -142,25 +144,27 @@
           "name": "Main course",
           "items": [
             {
-              "title": "Main1",
+              "title": "Mushroom goulash",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,F",
+              "description": "Bread dumplings & plant cream, chives"
             },
             {
-              "title": "Main2",
+              "title": "Lasagna Bolognese",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,C,G,L",
+              "description": "Minced meat & vegetables, béchamel & cheese"
             },
             {
-              "title": "Main3",
+              "title": "Fried chicken fillet",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "L,M",
+              "description": "Rice & bacon foliage, BBQ dip"
             }
           ]
         },
@@ -168,16 +172,16 @@
           "name": "dessert",
           "items": [
             {
-              "title": "dessert",
+              "title": "Strawberry fruit dumplings",
               "price": null,
               "tags": [],
-              "allergens": null,
+              "allergens": "A,C,G",
               "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-10": {
       "categories": [
@@ -185,9 +189,11 @@
           "name": "Appetizer",
           "items": [
             {
-              "title": "Entrance",
+              "title": "fruit",
               "price": null,
-              "tags": [],
+              "tags": [
+                "Vegan"
+              ],
               "allergens": null,
               "description": null
             }
@@ -197,25 +203,29 @@
           "name": "Main course",
           "items": [
             {
-              "title": "Main1",
+              "title": "Vegetable schnitzel",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,F,M",
+              "description": "Orange-tomato bulgur, tartare sauce"
             },
             {
-              "title": "Main2",
+              "title": "Beef ragout stroganoff",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Rindfleisch"
+              ],
+              "allergens": "A,G,M",
+              "description": "Potato croquettes, fresh chives"
             },
             {
-              "title": "Main3",
+              "title": "Grilled turkey skewer",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Pute"
+              ],
+              "allergens": "G",
+              "description": "Curry rice & letcho, Greek yogurt"
             }
           ]
         },
@@ -223,16 +233,16 @@
           "name": "dessert",
           "items": [
             {
-              "title": "dessert",
+              "title": "Apple crumble cake",
               "price": null,
               "tags": [],
-              "allergens": null,
+              "allergens": "A",
               "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-11": {
       "categories": [
@@ -240,9 +250,11 @@
           "name": "Appetizer",
           "items": [
             {
-              "title": "Entrance",
+              "title": "fruit",
               "price": null,
-              "tags": [],
+              "tags": [
+                "Vegan"
+              ],
               "allergens": null,
               "description": null
             }
@@ -252,25 +264,27 @@
           "name": "Main course",
           "items": [
             {
-              "title": "Main1",
+              "title": "Poppy seed noodles",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A",
+              "description": "Applesauce, powdered sugar"
             },
             {
-              "title": "Main2",
+              "title": "Half grilled chicken",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "G,M",
+              "description": "Potato salad, fresh parsley"
             },
             {
-              "title": "Main3",
+              "title": "Grilled cheese",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,G",
+              "description": "Tzatziki & antipasti, focaccia"
             }
           ]
         },
@@ -278,16 +292,16 @@
           "name": "dessert",
           "items": [
             {
-              "title": "dessert",
+              "title": "Buttermilk & Fruits",
               "price": null,
               "tags": [],
-              "allergens": null,
+              "allergens": "G",
               "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     }
   }
 }

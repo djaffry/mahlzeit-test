@@ -11,7 +11,7 @@
     "lat": 48.2215,
     "lon": 16.3952
   },
-  "fetchedAt": "2026-12-07T15:45:47.246Z",
+  "fetchedAt": "2026-12-09T18:03:25.406Z",
   "error": null,
   "days": {
     "2026-12-07": {
@@ -32,7 +32,7 @@
           "name": "Hauptspeise",
           "items": [
             {
-              "title": "Main1",
+              "title": "Fenstertag - geschlossen",
               "price": null,
               "tags": [],
               "allergens": null,
@@ -67,7 +67,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-08": {
       "categories": [
@@ -87,14 +87,14 @@
           "name": "Hauptspeise",
           "items": [
             {
-              "title": "Main1",
+              "title": "Einen schönen Feiertag",
               "price": null,
               "tags": [],
               "allergens": null,
-              "description": null
+              "description": "wünscht Dir dein BahnBistro-Team Lassallestraße"
             },
             {
-              "title": "Main2",
+              "title": "Maria Empfängnis",
               "price": null,
               "tags": [],
               "allergens": null,
@@ -122,7 +122,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-09": {
       "categories": [
@@ -130,9 +130,11 @@
           "name": "Vorspeise",
           "items": [
             {
-              "title": "Entree",
+              "title": "Obst",
               "price": null,
-              "tags": [],
+              "tags": [
+                "Vegan"
+              ],
               "allergens": null,
               "description": null
             }
@@ -142,25 +144,27 @@
           "name": "Hauptspeise",
           "items": [
             {
-              "title": "Main1",
+              "title": "Champignongulasch",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,F",
+              "description": "Semmelknödel & Plantcream, Schnittlauch"
             },
             {
-              "title": "Main2",
+              "title": "Lasagne Bolognese",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,C,G,L",
+              "description": "Faschiertes & Gemüse, Bechamel & Käse"
             },
             {
-              "title": "Main3",
+              "title": "Hühnerfilet gebraten",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "L,M",
+              "description": "Reis & Speckfisolen, BBQ-Dip"
             }
           ]
         },
@@ -168,16 +172,16 @@
           "name": "Dessert",
           "items": [
             {
-              "title": "Dessert",
+              "title": "Erdbeerfruchtknödel",
               "price": null,
               "tags": [],
-              "allergens": null,
+              "allergens": "A,C,G",
               "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-10": {
       "categories": [
@@ -185,9 +189,11 @@
           "name": "Vorspeise",
           "items": [
             {
-              "title": "Entree",
+              "title": "Obst",
               "price": null,
-              "tags": [],
+              "tags": [
+                "Vegan"
+              ],
               "allergens": null,
               "description": null
             }
@@ -197,25 +203,29 @@
           "name": "Hauptspeise",
           "items": [
             {
-              "title": "Main1",
+              "title": "Gemüseschnitzerl",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,F,M",
+              "description": "Orangen-Tomatenbulgur, Sauce Tartare"
             },
             {
-              "title": "Main2",
+              "title": "Rindsragout Stroganoff",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Rindfleisch"
+              ],
+              "allergens": "A,G,M",
+              "description": "Kartoffelkroketten, Frischer Schnittlauch"
             },
             {
-              "title": "Main3",
+              "title": "Putenspieß vom Grill",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Pute"
+              ],
+              "allergens": "G",
+              "description": "Curryreis & Letscho, Greek Yoghurt"
             }
           ]
         },
@@ -223,16 +233,16 @@
           "name": "Dessert",
           "items": [
             {
-              "title": "Dessert",
+              "title": "Apfel-Streuselkuchen",
               "price": null,
               "tags": [],
-              "allergens": null,
+              "allergens": "A",
               "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     },
     "2026-12-11": {
       "categories": [
@@ -240,9 +250,11 @@
           "name": "Vorspeise",
           "items": [
             {
-              "title": "Entree",
+              "title": "Obst",
               "price": null,
-              "tags": [],
+              "tags": [
+                "Vegan"
+              ],
               "allergens": null,
               "description": null
             }
@@ -252,25 +264,27 @@
           "name": "Hauptspeise",
           "items": [
             {
-              "title": "Main1",
+              "title": "Mohnnudeln",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A",
+              "description": "Apfelmus, Staubzucker"
             },
             {
-              "title": "Main2",
+              "title": "Halbes Grillhendl",
               "price": null,
-              "tags": [],
-              "allergens": null,
-              "description": null
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "G,M",
+              "description": "Erdäpfelsalat, Frische Petersilie"
             },
             {
-              "title": "Main3",
+              "title": "Grillkäse",
               "price": null,
               "tags": [],
-              "allergens": null,
-              "description": null
+              "allergens": "A,G",
+              "description": "Tzatziki & Antipasti, Focaccia"
             }
           ]
         },
@@ -278,16 +292,16 @@
           "name": "Dessert",
           "items": [
             {
-              "title": "Dessert",
+              "title": "Buttermilch & Früchte",
               "price": null,
               "tags": [],
-              "allergens": null,
+              "allergens": "G",
               "description": null
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-07T15:45:46.620Z"
+      "fetchedAt": "2026-12-09T18:03:24.488Z"
     }
   }
 }
