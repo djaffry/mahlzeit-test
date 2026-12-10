@@ -14,7 +14,7 @@
     "lat": 48.2217,
     "lon": 16.3932
   },
-  "fetchedAt": "2026-12-09T18:03:27.461Z",
+  "fetchedAt": "2026-12-10T19:53:53.990Z",
   "error": null,
   "days": {
     "2026-12-07": {
@@ -298,6 +298,147 @@
         }
       ],
       "fetchedAt": "2026-12-09T18:03:24.488Z"
+    },
+    "2026-12-10": {
+      "categories": [
+        {
+          "name": "Eintopf-Menü",
+          "items": [
+            {
+              "title": "Eintopf-Menü",
+              "price": "EUR 11,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Kleine Suppe/Bunter gem. Salat & großer Eintopf"
+            }
+          ]
+        },
+        {
+          "name": "Special-Menü",
+          "items": [
+            {
+              "title": "Special-Menü",
+              "price": "EUR 12,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Kleine Suppe/Bunter gem. Salat & großes Special"
+            }
+          ]
+        },
+        {
+          "name": "Suppen",
+          "items": [
+            {
+              "title": "Orientalische Zucchini 🥒-Karotten 🥕-Suppe",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Ras el-Hanout 🤎"
+            },
+            {
+              "title": "Herzhafte Linsensuppe",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Glutenfrei",
+                "Laktosefrei"
+              ],
+              "allergens": null,
+              "description": "Speck 🥓"
+            }
+          ]
+        },
+        {
+          "name": "Specials",
+          "items": [
+            {
+              "title": "Schweinsbraten",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Schweinefleisch"
+              ],
+              "allergens": null,
+              "description": "Serviettenknödeln & Krautsalat 🥬"
+            },
+            {
+              "title": "Asia-Nudeln",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": null,
+              "description": "Tofu, Wokgemüse 🥕 & Thai-Basilikum 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Eintöpfe",
+          "items": [
+            {
+              "title": "Rotes ❤️ Thai-Hühner-Curry",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Glutenfrei",
+                "Laktosefrei",
+                "Huhn"
+              ],
+              "allergens": null,
+              "description": "Kokos 🥥, Zitronengras 🌿, Romanesco 🥦, Pak Choi 🥬, Karfiol 🤍, Erbsen 🫛 & Reis – optional mit Koriander 🌿"
+            },
+            {
+              "title": "Sizilianische Caponata",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Oliven 🫒, Basilikum 🌿 & Reis – optional mit Petersilie 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Salate",
+          "items": [
+            {
+              "title": "Winterliche Bulgur-Salad Bowl",
+              "price": "6,10 / 8,10",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": "Karotten 🥕, Babyspinat 💚 & Kurkuma 🧡-Ingwer 🫚-Dressing"
+            },
+            {
+              "title": "Bunter gemischter Salat 🥬 🍅 🥒",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Sweets",
+          "items": [
+            {
+              "title": "Karamell 🤎-Panna Cotta",
+              "price": "3,90",
+              "tags": [
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Kirsch 🍒-Spiegel"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-10T19:53:52.327Z"
     }
   }
 }
