@@ -14,7 +14,7 @@
     "lat": 48.2217,
     "lon": 16.3932
   },
-  "fetchedAt": "2026-12-10T19:53:53.990Z",
+  "fetchedAt": "2026-12-11T21:05:12.957Z",
   "error": null,
   "days": {
     "2026-12-07": {
@@ -105,7 +105,7 @@
               "description": "Sweet potatoes 🍠, spinach 💚 & rice - optionally with coriander 🌿"
             },
             {
-              "title": "Braised oriental fennel 🌿 peppers 🫑 vegetables",
+              "title": "Braised, oriental fennel 🌿 peppers 🫑 vegetables",
               "price": "6,90 / 9,90",
               "tags": [
                 "Vegan",
@@ -388,7 +388,7 @@
               "description": "Coconut 🥥, lemongrass 🌿, Romanesco 🥦, pak choy 🥬, cauliflower 🤍, peas 🫛 & rice - optionally with coriander 🌿"
             },
             {
-              "title": "Sicilian Caponata",
+              "title": "Sicilian caponata",
               "price": "6,90 / 9,90",
               "tags": [
                 "Vegan",
@@ -439,6 +439,138 @@
         }
       ],
       "fetchedAt": "2026-12-10T19:53:52.327Z"
+    },
+    "2026-12-11": {
+      "categories": [
+        {
+          "name": "One pot meal",
+          "items": [
+            {
+              "title": "One pot meal",
+              "price": "EUR 11,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large stew"
+            }
+          ]
+        },
+        {
+          "name": "Special menu",
+          "items": [
+            {
+              "title": "Special menu",
+              "price": "EUR 12,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large special"
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "title": "Yellow 💛 roasted carrot soup 🥕",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Cardamom 🤎"
+            }
+          ]
+        },
+        {
+          "name": "Specials",
+          "items": [
+            {
+              "title": "Mac'n'cheese 🧀",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": null,
+              "description": null
+            },
+            {
+              "title": "Warm poppy seed noodles",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": null,
+              "description": "Plum roaster 💜"
+            }
+          ]
+        },
+        {
+          "name": "Stews",
+          "items": [
+            {
+              "title": "Mediterranean chicken stew from Styrian chicken",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Glutenfrei",
+                "Laktosefrei",
+                "Huhn"
+              ],
+              "allergens": null,
+              "description": "Melanzani 🍆, zucchini 🥒, baby carrots 🥕, tomatoes 🍅 & rice"
+            },
+            {
+              "title": "Potatoes 🥔 pumpkin 🎃 ragout - in hazelnut sauce",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Rice"
+            }
+          ]
+        },
+        {
+          "name": "Salads",
+          "items": [
+            {
+              "title": "Winter Bulgur Salad Bowl",
+              "price": "6,10 / 8,10",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": "Carrots 🥕, baby spinach 💚 & turmeric 🧡-ginger 🫚 dressing"
+            },
+            {
+              "title": "Colorful mixed salad 🥬 🍅 🥒",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Sweets",
+          "items": [
+            {
+              "title": "Banana split 🍌",
+              "price": "3,90",
+              "tags": [
+                "Vegetarisch",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "white & dark chocolate pieces 🍫 - in a cup"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-11T21:05:09.606Z"
     }
   }
 }
