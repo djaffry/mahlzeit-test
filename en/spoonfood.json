@@ -14,7 +14,7 @@
     "lat": 48.2217,
     "lon": 16.3932
   },
-  "fetchedAt": "2026-12-14T21:12:56.133Z",
+  "fetchedAt": "2026-12-16T00:32:27.267Z",
   "error": null,
   "days": {
     "2026-12-14": {
@@ -157,6 +157,148 @@
         }
       ],
       "fetchedAt": "2026-12-14T21:12:54.428Z"
+    },
+    "2026-12-15": {
+      "categories": [
+        {
+          "name": "One pot meal",
+          "items": [
+            {
+              "title": "One pot meal",
+              "price": "EUR 11,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large stew"
+            }
+          ]
+        },
+        {
+          "name": "Special menu",
+          "items": [
+            {
+              "title": "Special menu",
+              "price": "EUR 12,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large special"
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "title": "SpoonFood’s Chick-Tea (chicken broth 💪)",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": null,
+              "description": "Fries & chives 🌿"
+            },
+            {
+              "title": "Chickpea cauliflower 🤍 soup",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Ras el Hanout 🤎"
+            }
+          ]
+        },
+        {
+          "name": "Specials",
+          "items": [
+            {
+              "title": "Rice meat from the Waldviertler free-range turkey",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Paprika 🫑 – optionally with sour cream"
+            },
+            {
+              "title": "Braised oven pumpkin 🎃",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Sweet potatoes 🍠, chickpeas, leaf spinach 💚, feta & tahini yogurt dip - plus a small side salad 🥗"
+            }
+          ]
+        },
+        {
+          "name": "Stews",
+          "items": [
+            {
+              "title": "Callalou – Caribbean stew",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Glutenfrei",
+                "Laktosefrei"
+              ],
+              "allergens": null,
+              "description": "Leaf spinach 💚, sweet potatoes 🍠, coconut 🥥, bacon 🥓 & rice"
+            },
+            {
+              "title": "Winter ❄️-Power 💪-Stew",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Peas 🫛, cabbage 🥬, salad 🥗, beets 🫜 & rice - optionally with parsley 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Salads",
+          "items": [
+            {
+              "title": "Mountain lentil salad bowl",
+              "price": "6,10 / 8,10",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "braised oven pumpkin 🎃, celery stalks 🌿 & citrus dressing 🍋"
+            },
+            {
+              "title": "Colorful mixed salad 🥬 🍅 🥒",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Sweets",
+          "items": [
+            {
+              "title": "Chocolate 🍫 ricotta cream",
+              "price": "3,90",
+              "tags": [
+                "Vegetarisch",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Honey 🍯 & nuts 🥜"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-16T00:32:25.911Z"
     }
   }
 }

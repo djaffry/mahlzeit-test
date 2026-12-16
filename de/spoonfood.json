@@ -14,7 +14,7 @@
     "lat": 48.2217,
     "lon": 16.3932
   },
-  "fetchedAt": "2026-12-14T21:12:56.133Z",
+  "fetchedAt": "2026-12-16T00:32:27.267Z",
   "error": null,
   "days": {
     "2026-12-14": {
@@ -157,6 +157,148 @@
         }
       ],
       "fetchedAt": "2026-12-14T21:12:54.428Z"
+    },
+    "2026-12-15": {
+      "categories": [
+        {
+          "name": "Eintopf-Menü",
+          "items": [
+            {
+              "title": "Eintopf-Menü",
+              "price": "EUR 11,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Kleine Suppe/Bunter gem. Salat & großer Eintopf"
+            }
+          ]
+        },
+        {
+          "name": "Special-Menü",
+          "items": [
+            {
+              "title": "Special-Menü",
+              "price": "EUR 12,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Kleine Suppe/Bunter gem. Salat & großes Special"
+            }
+          ]
+        },
+        {
+          "name": "Suppen",
+          "items": [
+            {
+              "title": "SpoonFood’s Chick-Tea (Hühner-Kraftbrühe 💪)",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": null,
+              "description": "Frittaten & Schnittlauch 🌿"
+            },
+            {
+              "title": "Kichererbsen-Karfiol 🤍-Suppe",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Ras el-Hanout 🤎"
+            }
+          ]
+        },
+        {
+          "name": "Specials",
+          "items": [
+            {
+              "title": "Reisfleisch von der Waldviertler Freilandpute",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Paprika 🫑 – optional mit Sauerrahm"
+            },
+            {
+              "title": "Geschmorter Ofen-Kürbis 🎃",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Süßkartoffeln 🍠, Kichererbsen, Blattspinat 💚, Feta & Tahini-Joghurt-Dip - dazu ein kleiner Beilagensalat 🥗"
+            }
+          ]
+        },
+        {
+          "name": "Eintöpfe",
+          "items": [
+            {
+              "title": "Callalou – karibischer Eintopf",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Glutenfrei",
+                "Laktosefrei"
+              ],
+              "allergens": null,
+              "description": "Blattspinat 💚, Süßkartoffeln 🍠, Kokos 🥥, Speck 🥓 & Reis"
+            },
+            {
+              "title": "Winter ❄️-Power 💪-Eintopf",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Erbsen 🫛, Kohl 🥬, Kochsalat 🥗, roten Rüben 🫜 & Reis – optional mit Petersilie 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Salate",
+          "items": [
+            {
+              "title": "Berglinsen-Salad Bowl",
+              "price": "6,10 / 8,10",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "geschmortem Ofen-Kürbis 🎃, Stangensellerie 🌿 & Zitrusdressing 🍋"
+            },
+            {
+              "title": "Bunter gemischter Salat 🥬 🍅 🥒",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Sweets",
+          "items": [
+            {
+              "title": "Schoko 🍫-Ricotta-Creme",
+              "price": "3,90",
+              "tags": [
+                "Vegetarisch",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Honig 🍯 & Nüssen 🥜"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-16T00:32:25.911Z"
     }
   }
 }
