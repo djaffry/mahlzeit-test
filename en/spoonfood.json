@@ -14,7 +14,7 @@
     "lat": 48.2217,
     "lon": 16.3932
   },
-  "fetchedAt": "2026-12-21T11:00:35.996Z",
+  "fetchedAt": "2026-12-22T11:49:20.328Z",
   "error": null,
   "days": {
     "2026-12-21": {
@@ -153,6 +153,147 @@
         }
       ],
       "fetchedAt": "2026-12-21T11:00:34.004Z"
+    },
+    "2026-12-22": {
+      "categories": [
+        {
+          "name": "One pot meal",
+          "items": [
+            {
+              "title": "One pot meal",
+              "price": "EUR 11,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large stew"
+            }
+          ]
+        },
+        {
+          "name": "Special menu",
+          "items": [
+            {
+              "title": "Special menu",
+              "price": "EUR 12,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large special"
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "title": "Kohlrabi 🤍 cream soup - optional",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Chives 🌿"
+            },
+            {
+              "title": "Beetroot 🫜 horseradish 🫚 soup - optional",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Chives 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Specials",
+          "items": [
+            {
+              "title": "Murgh Tikka-Tandoori 🧡 Chicken (chicken pieces from the oven) on cardamom 🤎 cousocus",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": null,
+              "description": "Herbal 🌿 tahini dip - optionally with coriander 🌿"
+            },
+            {
+              "title": "Polenta and vegetable casserole",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": null,
+              "description": "Feta, aubergine 🍆, zucchini 🥒 & leek 🌿 - optionally with sour cream"
+            }
+          ]
+        },
+        {
+          "name": "Stews",
+          "items": [
+            {
+              "title": "Chili con carne (with mixed minced meat)",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Glutenfrei",
+                "Laktosefrei"
+              ],
+              "allergens": null,
+              "description": "Corn 🌽, beans 🫘, peppers 🫑, tomatoes 🍅 & rice - optionally with sour cream"
+            },
+            {
+              "title": "Vegetable tagine",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Zucchini 🥒, carrots 🥕, broccoli 🥦, aubergine 🍆, dates & rice - optionally with coriander 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Salads",
+          "items": [
+            {
+              "title": "Braised Pumpkin 🎃 Chickpea Salad Bowl",
+              "price": "6,10 / 8,10",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Leaf spinach 💚, cucumber 🥒 & sesame dressing"
+            },
+            {
+              "title": "Colorful mixed salad 🥬 🍅 🥒",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Sweets",
+          "items": [
+            {
+              "title": "Vanilla 💛-Panna Cotta",
+              "price": "3,90",
+              "tags": [
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Red wine pears 🍐"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-22T11:49:18.402Z"
     }
   }
 }
