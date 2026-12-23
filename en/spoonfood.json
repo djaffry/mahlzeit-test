@@ -14,7 +14,7 @@
     "lat": 48.2217,
     "lon": 16.3932
   },
-  "fetchedAt": "2026-12-22T11:49:20.328Z",
+  "fetchedAt": "2026-12-23T11:39:29.199Z",
   "error": null,
   "days": {
     "2026-12-21": {
@@ -294,6 +294,151 @@
         }
       ],
       "fetchedAt": "2026-12-22T11:49:18.402Z"
+    },
+    "2026-12-23": {
+      "categories": [
+        {
+          "name": "One pot meal",
+          "items": [
+            {
+              "title": "One pot meal",
+              "price": "EUR 11,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large stew"
+            }
+          ]
+        },
+        {
+          "name": "Special menu",
+          "items": [
+            {
+              "title": "Special menu",
+              "price": "EUR 12,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Small soup/colorful mixed salad & large special"
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "title": "Vegetable 🥦🥕🌿 cream soup",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Ras el Hanout 🤎"
+            },
+            {
+              "title": "Tomato 🍅 polenta 💛 cream soup - optional",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": null,
+              "description": "Chives 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Specials",
+          "items": [
+            {
+              "title": "Cheese dumplings on sauerkraut",
+              "price": "7,90 / 10,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Bacon 🥓"
+            },
+            {
+              "title": "Italian risoni pan",
+              "price": "7,90 / 10,90",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": null,
+              "description": "Tomatoes 🍅, olives 🫒, peppers 🫑 & zucchini 🥒 - optionally with Parmesan - plus a small side salad 🥗"
+            }
+          ]
+        },
+        {
+          "name": "Stews",
+          "items": [
+            {
+              "title": "Creamy veal slices",
+              "price": "6,90 / 9,90",
+              "tags": [],
+              "allergens": null,
+              "description": "Carrots 🥕, mushrooms 🍄‍🟫 & spaetzle"
+            },
+            {
+              "title": "Celery 🤍 parsnip stew",
+              "price": "6,90 / 9,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Carrots 🥕 & rice - optionally with chives 🌿"
+            }
+          ]
+        },
+        {
+          "name": "Salads",
+          "items": [
+            {
+              "title": "Braised Pumpkin 🎃 Chickpea Salad Bowl",
+              "price": "6,10 / 8,10",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Leaf spinach 💚, cucumber 🥒 & sesame dressing"
+            },
+            {
+              "title": "Colorful mixed salad 🥬 🍅 🥒",
+              "price": "4,20 / 6,20",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Sweets",
+          "items": [
+            {
+              "title": "Vanilla 💛-Panna Cotta",
+              "price": "3,90",
+              "tags": [
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Red wine pears 🍐"
+            },
+            {
+              "title": "Vegan chocolate mousse 🍫",
+              "price": "3,90",
+              "tags": [
+                "Vegan",
+                "Glutenfrei"
+              ],
+              "allergens": null,
+              "description": "Pumpkin seeds 💚"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-23T11:39:27.339Z"
     }
   }
 }
