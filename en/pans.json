@@ -1,0 +1,18 @@
+{
+  "id": "pans",
+  "title": "pAn's",
+  "url": "https://www.pans.at/tagesmenue/",
+  "type": "specials",
+  "icon": "chef-hat",
+  "cuisine": [
+    "bistro"
+  ],
+  "outdoor": true,
+  "coordinates": {
+    "lat": 48.2242,
+    "lon": 16.3969
+  },
+  "fetchedAt": "2026-12-28T13:26:50.103Z",
+  "error": "fetch failed → Connect Timeout Error (attempted address: www.pans.at:443, timeout: 10000ms)",
+  "days": {}
+}

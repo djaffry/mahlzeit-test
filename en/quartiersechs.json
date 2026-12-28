@@ -1,0 +1,639 @@
+{
+  "id": "quartiersechs",
+  "title": "Quartier Sechs",
+  "url": "https://www.quartiersechs.at/",
+  "type": "full",
+  "icon": "utensils",
+  "cuisine": [
+    "Canteen"
+  ],
+  "edenred": true,
+  "coordinates": {
+    "lat": 48.2218,
+    "lon": 16.3935
+  },
+  "fetchedAt": "2026-12-28T13:26:16.353Z",
+  "error": null,
+  "days": {
+    "2026-12-28": {
+      "categories": [
+        {
+          "name": "Soup of the day clear",
+          "items": [
+            {
+              "title": "Beef soup, chicken soup, vegetable soup optionally with semolina dumplings, fries, liver dumplings",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Vegan soup of the day",
+          "items": [
+            {
+              "title": "Garlic cream soup",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course traditional",
+          "items": [
+            {
+              "title": "Grilled pork chop steak, french fries, cocktail sauce, pepperoni",
+              "price": "12,30 €",
+              "tags": [
+                "Schweinefleisch"
+              ],
+              "allergens": "C,M",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course vegetarian/vegan",
+          "items": [
+            {
+              "title": "Cauliflower-potato curry, coconut rice",
+              "price": "12,30 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,F,L,M,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta station",
+          "items": [
+            {
+              "title": "Ravioli prosciutto & sage, pumpkin gnocchi, lemon linguini, olive oil with herbs, mushroom sauce, hazelnut - rocket pesto, grilled peppers, olives, cherry tomatoes, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Spicy chicken, green beans, Thai basil with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" plaice fillet, tempura batter, shii-take mushroom sauce with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Crispy fried tofu with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cream or mousse",
+          "items": [
+            {
+              "title": "Plum poppy seed mousse",
+              "price": null,
+              "tags": [],
+              "allergens": "F",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cakes and tarts",
+          "items": [
+            {
+              "title": "Covered pear cake",
+              "price": null,
+              "tags": [],
+              "allergens": "A",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Fruit small",
+          "items": [
+            {
+              "title": "Seasonal fruit",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    },
+    "2026-12-29": {
+      "categories": [
+        {
+          "name": "Soup of the day clear",
+          "items": [
+            {
+              "title": "Beef soup, chicken soup, vegetable soup optionally with semolina dumplings, fries, liver dumplings",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Vegan soup of the day",
+          "items": [
+            {
+              "title": "Broccoli cream soup",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course traditional",
+          "items": [
+            {
+              "title": "Baked chicken schnitzel, pumpkin seed breadcrumbs, vegetable rice",
+              "price": "12,30 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,C,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course vegetarian/vegan",
+          "items": [
+            {
+              "title": "Tempeh \"Paprika-Hendl-Style\", water sparrows",
+              "price": "12,30 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,F,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta station",
+          "items": [
+            {
+              "title": "Ravioli prosciutto & sage, pumpkin gnocchi, lemon linguini, olive oil with herbs, mushroom sauce, hazelnut - rocket pesto, grilled peppers, olives, cherry tomatoes, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Spicy chicken, green beans, Thai basil with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" plaice fillet, tempura batter, shii-take mushroom sauce with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Crispy fried tofu with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cream or mousse",
+          "items": [
+            {
+              "title": "Vegan chocolate mousse, raspberry",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,G,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cakes and tarts",
+          "items": [
+            {
+              "title": "Malakoff slices",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C,G,H",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Fruit small",
+          "items": [
+            {
+              "title": "Seasonal fruit",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    },
+    "2026-12-30": {
+      "categories": [
+        {
+          "name": "Soup of the day clear",
+          "items": [
+            {
+              "title": "Beef soup, chicken soup, vegetable soup optionally with semolina dumplings, fries, liver dumplings",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Vegan soup of the day",
+          "items": [
+            {
+              "title": "Cream of celery soup, roasted hazelnuts",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "H,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course traditional",
+          "items": [
+            {
+              "title": "Baked leg ham patties, cream cucumber salad",
+              "price": "12,30 €",
+              "tags": [
+                "Schweinefleisch"
+              ],
+              "allergens": "A,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course vegetarian/vegan",
+          "items": [
+            {
+              "title": "Potato-carrot patties, beluga lentils, soy sauce dip",
+              "price": "12,30 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,F,H,L,M,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta station",
+          "items": [
+            {
+              "title": "Ravioli prosciutto & sage, pumpkin gnocchi, lemon linguini, olive oil with herbs, mushroom sauce, hazelnut - rocket pesto, grilled peppers, olives, cherry tomatoes, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Spicy chicken, green beans, Thai basil with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" plaice fillet, tempura batter, shii-take mushroom sauce with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Crispy fried tofu with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cream or mousse",
+          "items": [
+            {
+              "title": "Vanilla Creme Brulee",
+              "price": null,
+              "tags": [],
+              "allergens": "C,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cakes and tarts",
+          "items": [
+            {
+              "title": "Banana slices",
+              "price": null,
+              "tags": [],
+              "allergens": "A,F,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Fruit small",
+          "items": [
+            {
+              "title": "Seasonal fruit",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    },
+    "2026-12-31": {
+      "categories": [
+        {
+          "name": "Soup of the day clear",
+          "items": [
+            {
+              "title": "Beef soup, chicken soup, vegetable soup optionally with semolina dumplings, fries, liver dumplings",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Vegan soup of the day",
+          "items": [
+            {
+              "title": "Carrots - coconut soup, pineapple pieces, mushrooms",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course traditional",
+          "items": [
+            {
+              "title": "Bohemian roast beef, potato dumplings",
+              "price": "12,30 €",
+              "tags": [
+                "Rindfleisch"
+              ],
+              "allergens": "A,F,G,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Main course vegetarian/vegan",
+          "items": [
+            {
+              "title": "Red lentils - spinach dal, fried sweet potato cubes",
+              "price": "12,30 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,N",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta station",
+          "items": [
+            {
+              "title": "Ravioli prosciutto & sage, pumpkin gnocchi, lemon linguini, olive oil with herbs, mushroom sauce, hazelnut - rocket pesto, grilled peppers, olives, cherry tomatoes, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Spicy chicken, green beans, Thai basil with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" plaice fillet, tempura batter, shii-take mushroom sauce with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Crispy fried tofu with wok vegetables, jasmine rice",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cream or mousse",
+          "items": [
+            {
+              "title": "Vegan coconut mousse",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Cakes and tarts",
+          "items": [
+            {
+              "title": "Chocolate strawberry slices",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C,F,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Fruit small",
+          "items": [
+            {
+              "title": "Seasonal fruit",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    }
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "id": "quartiersechs",
+  "title": "Quartier Sechs",
+  "url": "https://www.quartiersechs.at/",
+  "type": "full",
+  "icon": "utensils",
+  "cuisine": [
+    "Kantine"
+  ],
+  "edenred": true,
+  "coordinates": {
+    "lat": 48.2218,
+    "lon": 16.3935
+  },
+  "fetchedAt": "2026-12-28T13:26:16.353Z",
+  "error": null,
+  "days": {
+    "2026-12-28": {
+      "categories": [
+        {
+          "name": "Tagessuppe klar",
+          "items": [
+            {
+              "title": "Rindsuppe, Hühnersuppe, Gemüsesuppe wahlweise mit Grießnockerl, Frittaten, Leberknödel",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Tagessuppe vegan",
+          "items": [
+            {
+              "title": "Knoblauchcremesuppe",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Traditionell",
+          "items": [
+            {
+              "title": "Gegrilltes Schweinsschopfsteak, Pommes Frites, Cocktailsauce, Pfefferoni",
+              "price": "12,30 €",
+              "tags": [
+                "Schweinefleisch"
+              ],
+              "allergens": "C,M",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Vegetarisch/Vegan",
+          "items": [
+            {
+              "title": "Karfiol-Erdäpfel Curry, Kokosreis",
+              "price": "12,30 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,F,L,M,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta Station",
+          "items": [
+            {
+              "title": "Ravioli Prosciutto & Salbei, Kürbis Gnocchi, Zitronen Linguini, Olivenöl mit Kräutern, Champignonsauce, Haselnuss - Rucola Pesto, gegrillter Paprika, Oliven, Cherrytomaten, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Scharfes Huhn, grüne Bohnen, Thai Basilikum mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" Schollenfilet, Tempurateig, Shii-Take Pilzsauce mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Knusprig frittierter Tofu mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & Maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Creme oder Mousse",
+          "items": [
+            {
+              "title": "Zwetschken - Mohnmousse",
+              "price": null,
+              "tags": [],
+              "allergens": "F",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Kuchen und Torten",
+          "items": [
+            {
+              "title": "Gedeckter Birnenkuchen",
+              "price": null,
+              "tags": [],
+              "allergens": "A",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Obst klein",
+          "items": [
+            {
+              "title": "Obst der Saison",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    },
+    "2026-12-29": {
+      "categories": [
+        {
+          "name": "Tagessuppe klar",
+          "items": [
+            {
+              "title": "Rindsuppe, Hühnersuppe, Gemüsesuppe wahlweise mit Grießnockerl, Frittaten, Leberknödel",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Tagessuppe vegan",
+          "items": [
+            {
+              "title": "Broccolicremesuppe",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Traditionell",
+          "items": [
+            {
+              "title": "Gebackenes Hühnerschnitzel, Kürbiskernpanier, Gemüsereis",
+              "price": "12,30 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,C,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Vegetarisch/Vegan",
+          "items": [
+            {
+              "title": "Tempeh \"Paprika-Hendl-Style\", Wasserspatzen",
+              "price": "12,30 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,F,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta Station",
+          "items": [
+            {
+              "title": "Ravioli Prosciutto & Salbei, Kürbis Gnocchi, Zitronen Linguini, Olivenöl mit Kräutern, Champignonsauce, Haselnuss - Rucola Pesto, gegrillter Paprika, Oliven, Cherrytomaten, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Scharfes Huhn, grüne Bohnen, Thai Basilikum mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" Schollenfilet, Tempurateig, Shii-Take Pilzsauce mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Knusprig frittierter Tofu mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & Maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Creme oder Mousse",
+          "items": [
+            {
+              "title": "Veganes Mousse au chocolat, Himbeere",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,G,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Kuchen und Torten",
+          "items": [
+            {
+              "title": "Malakoffschnitte",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C,G,H",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Obst klein",
+          "items": [
+            {
+              "title": "Obst der Saison",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    },
+    "2026-12-30": {
+      "categories": [
+        {
+          "name": "Tagessuppe klar",
+          "items": [
+            {
+              "title": "Rindsuppe, Hühnersuppe, Gemüsesuppe wahlweise mit Grießnockerl, Frittaten, Leberknödel",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Tagessuppe vegan",
+          "items": [
+            {
+              "title": "Selleriecremesuppe, geröstete Haselnüsse",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "H,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Traditionell",
+          "items": [
+            {
+              "title": "Überbackene Beinschinkenfleckerl, Rahmgurkensalat",
+              "price": "12,30 €",
+              "tags": [
+                "Schweinefleisch"
+              ],
+              "allergens": "A,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Vegetarisch/Vegan",
+          "items": [
+            {
+              "title": "Erdäpfel-Karotten Laibchen, Beluga Linsen, Sojaskyr Dip",
+              "price": "12,30 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,F,H,L,M,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta Station",
+          "items": [
+            {
+              "title": "Ravioli Prosciutto & Salbei, Kürbis Gnocchi, Zitronen Linguini, Olivenöl mit Kräutern, Champignonsauce, Haselnuss - Rucola Pesto, gegrillter Paprika, Oliven, Cherrytomaten, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Scharfes Huhn, grüne Bohnen, Thai Basilikum mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" Schollenfilet, Tempurateig, Shii-Take Pilzsauce mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Knusprig frittierter Tofu mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & Maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Creme oder Mousse",
+          "items": [
+            {
+              "title": "Vanille Creme Brulee",
+              "price": null,
+              "tags": [],
+              "allergens": "C,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Kuchen und Torten",
+          "items": [
+            {
+              "title": "Bananen Schnitte",
+              "price": null,
+              "tags": [],
+              "allergens": "A,F,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Obst klein",
+          "items": [
+            {
+              "title": "Obst der Saison",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    },
+    "2026-12-31": {
+      "categories": [
+        {
+          "name": "Tagessuppe klar",
+          "items": [
+            {
+              "title": "Rindsuppe, Hühnersuppe, Gemüsesuppe wahlweise mit Grießnockerl, Frittaten, Leberknödel",
+              "price": null,
+              "tags": [
+                "Rindfleisch",
+                "Schweinefleisch",
+                "Huhn"
+              ],
+              "allergens": "A,C,G,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Tagessuppe vegan",
+          "items": [
+            {
+              "title": "Karotten - Kokossüppchen, Ananasstücke, Pilze",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,L",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Traditionell",
+          "items": [
+            {
+              "title": "Böhmischer Rindsbraten, Erdäpfelknödel",
+              "price": "12,30 €",
+              "tags": [
+                "Rindfleisch"
+              ],
+              "allergens": "A,F,G,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Hauptspeise Vegetarisch/Vegan",
+          "items": [
+            {
+              "title": "Rote Linsen - Spinat Dal, frittierte Süßkartoffelwürfel",
+              "price": "12,30 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,N",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Pasta Station",
+          "items": [
+            {
+              "title": "Ravioli Prosciutto & Salbei, Kürbis Gnocchi, Zitronen Linguini, Olivenöl mit Kräutern, Champignonsauce, Haselnuss - Rucola Pesto, gegrillter Paprika, Oliven, Cherrytomaten, Grana",
+              "price": "9,90 €",
+              "tags": [
+                "Vegetarisch"
+              ],
+              "allergens": "A,C,F,G,H,L,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Asia Corner",
+          "items": [
+            {
+              "title": "\"Phat Kraphao Gai\" Scharfes Huhn, grüne Bohnen, Thai Basilikum mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Huhn"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "\"Chen Pla\" Schollenfilet, Tempurateig, Shii-Take Pilzsauce mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Fisch"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Knusprig frittierter Tofu mit Wokgemüse, Jasminreis",
+              "price": "10,90 €",
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "A,D,F,N,O",
+              "description": null
+            },
+            {
+              "title": "Sushi & Maki",
+              "price": "10,90 €",
+              "tags": [],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Creme oder Mousse",
+          "items": [
+            {
+              "title": "Veganes Kokosmousse",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": "F,O",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Kuchen und Torten",
+          "items": [
+            {
+              "title": "Schoko - Erdbeerschnitte",
+              "price": null,
+              "tags": [],
+              "allergens": "A,C,F,G",
+              "description": null
+            }
+          ]
+        },
+        {
+          "name": "Obst klein",
+          "items": [
+            {
+              "title": "Obst der Saison",
+              "price": null,
+              "tags": [
+                "Vegan"
+              ],
+              "allergens": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-28T13:26:14.609Z"
+    }
+  }
+}
