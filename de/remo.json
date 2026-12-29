@@ -12,7 +12,233 @@
     "lat": 48.2254,
     "lon": 16.3948
   },
-  "fetchedAt": "2026-12-28T13:26:20.064Z",
-  "error": "fetch failed → ",
-  "days": {}
+  "fetchedAt": "2026-12-29T12:49:41.918Z",
+  "error": null,
+  "days": {
+    "2026-12-28": {
+      "categories": [
+        {
+          "name": "Aktuelle Specials",
+          "items": [
+            {
+              "title": "Pizza Donna Verde",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, gegrille Zucchini, gegrillte Champignons, rote Zwiebel, gelbe Datterini Passata, Rucola, Basilikum"
+            },
+            {
+              "title": "Pizza Fire Starter",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Salami Napoli, Ndujacreme, Ricotta, grüne Pomodori semisecchi, Mozzarella Fior di Latte, Basilikum"
+            },
+            {
+              "title": "Pizza Big Apple",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Ital. Roastbeef, Mozzarella Fior di Latte, Stracciatella, Rucola, hausgemachtes Zwiebelchutney, Zitronenöl"
+            },
+            {
+              "title": "Pizza Melanzani Sunrise",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, Pesto di Pomodori secchi, gelbe Datterini Passata, hausgemachtes Zwiebelchutney, Mozzarella Fior di Latte, Parmesan, Basilikum"
+            },
+            {
+              "title": "Pizza Tartufata",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Champignons gegrillt, Trüffelöl, Mozzarella Fior di Latte, Ricotta Tartufata, Rucola, Parmesan Flocken, Basilikum"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-29T12:49:39.626Z"
+    },
+    "2026-12-29": {
+      "categories": [
+        {
+          "name": "Aktuelle Specials",
+          "items": [
+            {
+              "title": "Pizza Donna Verde",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, gegrille Zucchini, gegrillte Champignons, rote Zwiebel, gelbe Datterini Passata, Rucola, Basilikum"
+            },
+            {
+              "title": "Pizza Fire Starter",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Salami Napoli, Ndujacreme, Ricotta, grüne Pomodori semisecchi, Mozzarella Fior di Latte, Basilikum"
+            },
+            {
+              "title": "Pizza Big Apple",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Ital. Roastbeef, Mozzarella Fior di Latte, Stracciatella, Rucola, hausgemachtes Zwiebelchutney, Zitronenöl"
+            },
+            {
+              "title": "Pizza Melanzani Sunrise",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, Pesto di Pomodori secchi, gelbe Datterini Passata, hausgemachtes Zwiebelchutney, Mozzarella Fior di Latte, Parmesan, Basilikum"
+            },
+            {
+              "title": "Pizza Tartufata",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Champignons gegrillt, Trüffelöl, Mozzarella Fior di Latte, Ricotta Tartufata, Rucola, Parmesan Flocken, Basilikum"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-29T12:49:39.626Z"
+    },
+    "2026-12-30": {
+      "categories": [
+        {
+          "name": "Aktuelle Specials",
+          "items": [
+            {
+              "title": "Pizza Donna Verde",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, gegrille Zucchini, gegrillte Champignons, rote Zwiebel, gelbe Datterini Passata, Rucola, Basilikum"
+            },
+            {
+              "title": "Pizza Fire Starter",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Salami Napoli, Ndujacreme, Ricotta, grüne Pomodori semisecchi, Mozzarella Fior di Latte, Basilikum"
+            },
+            {
+              "title": "Pizza Big Apple",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Ital. Roastbeef, Mozzarella Fior di Latte, Stracciatella, Rucola, hausgemachtes Zwiebelchutney, Zitronenöl"
+            },
+            {
+              "title": "Pizza Melanzani Sunrise",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, Pesto di Pomodori secchi, gelbe Datterini Passata, hausgemachtes Zwiebelchutney, Mozzarella Fior di Latte, Parmesan, Basilikum"
+            },
+            {
+              "title": "Pizza Tartufata",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Champignons gegrillt, Trüffelöl, Mozzarella Fior di Latte, Ricotta Tartufata, Rucola, Parmesan Flocken, Basilikum"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-29T12:49:39.626Z"
+    },
+    "2026-12-31": {
+      "categories": [
+        {
+          "name": "Aktuelle Specials",
+          "items": [
+            {
+              "title": "Pizza Donna Verde",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, gegrille Zucchini, gegrillte Champignons, rote Zwiebel, gelbe Datterini Passata, Rucola, Basilikum"
+            },
+            {
+              "title": "Pizza Fire Starter",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Salami Napoli, Ndujacreme, Ricotta, grüne Pomodori semisecchi, Mozzarella Fior di Latte, Basilikum"
+            },
+            {
+              "title": "Pizza Big Apple",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Ital. Roastbeef, Mozzarella Fior di Latte, Stracciatella, Rucola, hausgemachtes Zwiebelchutney, Zitronenöl"
+            },
+            {
+              "title": "Pizza Melanzani Sunrise",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, Pesto di Pomodori secchi, gelbe Datterini Passata, hausgemachtes Zwiebelchutney, Mozzarella Fior di Latte, Parmesan, Basilikum"
+            },
+            {
+              "title": "Pizza Tartufata",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Champignons gegrillt, Trüffelöl, Mozzarella Fior di Latte, Ricotta Tartufata, Rucola, Parmesan Flocken, Basilikum"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-29T12:49:39.626Z"
+    },
+    "2027-01-01": {
+      "categories": [
+        {
+          "name": "Aktuelle Specials",
+          "items": [
+            {
+              "title": "Pizza Donna Verde",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, gegrille Zucchini, gegrillte Champignons, rote Zwiebel, gelbe Datterini Passata, Rucola, Basilikum"
+            },
+            {
+              "title": "Pizza Fire Starter",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Salami Napoli, Ndujacreme, Ricotta, grüne Pomodori semisecchi, Mozzarella Fior di Latte, Basilikum"
+            },
+            {
+              "title": "Pizza Big Apple",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Ital. Roastbeef, Mozzarella Fior di Latte, Stracciatella, Rucola, hausgemachtes Zwiebelchutney, Zitronenöl"
+            },
+            {
+              "title": "Pizza Melanzani Sunrise",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Gegrillte Melanzani, Pesto di Pomodori secchi, gelbe Datterini Passata, hausgemachtes Zwiebelchutney, Mozzarella Fior di Latte, Parmesan, Basilikum"
+            },
+            {
+              "title": "Pizza Tartufata",
+              "price": null,
+              "tags": [],
+              "allergens": null,
+              "description": "Champignons gegrillt, Trüffelöl, Mozzarella Fior di Latte, Ricotta Tartufata, Rucola, Parmesan Flocken, Basilikum"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-29T12:49:39.626Z"
+    }
+  }
 }
